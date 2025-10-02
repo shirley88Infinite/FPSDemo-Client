@@ -1,0 +1,7 @@
+[
+{"id":1001,"roleName":"Soldier A","prefabName":"TS_militias_desert_A","roleType":1,"health":100,"weaponID":1001},
+{"id":1002,"roleName":"Soldier B","prefabName":"TS_militias_desert_B","roleType":1,"health":100,"weaponID":1002},
+{"id":1003,"roleName":"Soldier C","prefabName":"TS_militias_desert_C","roleType":1,"health":100,"weaponID":1003},
+{"id":1004,"roleName":"Soldier D","prefabName":"TS_militias_desert_D","roleType":1,"health":100,"weaponID":1004},
+{"id":1005,"roleName":"Soldier E","prefabName":"TS_militias_desert_E","roleType":1,"health":100,"weaponID":1005}
+]
